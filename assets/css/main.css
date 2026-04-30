@@ -1188,9 +1188,24 @@ footer {
 @media (max-width: 768px) {
   /* Mobile menu: hidden by default, shown when body.nav-open is set */
   .burger-menu { display: block; }
-  
+
   /* Убеждаемся, что иконки остаются выровненными по правому краю на мобильных */
-  .controls { justify-content: flex-end; }
+  .controls {
+    justify-content: flex-end;
+    z-index: 1101;
+    position: relative;
+  }
+
+  .controls button {
+    padding: 0.35rem 0.5rem;
+    font-size: 0.875rem;
+  }
+
+  .controls .theme-toggle,
+  .controls .lang-toggle {
+    width: 32px;
+    height: 32px;
+  }
 
   header nav {
     position: fixed;
@@ -1266,6 +1281,40 @@ footer {
   .footer-column nav a {
     font-size: 0.85rem;
     padding: 0.2rem 0;
+  }
+
+  /* Optimize grids for mobile */
+  .services-grid {
+    grid-template-columns: repeat(auto-fit, minmax(auto, 1fr));
+    gap: 1rem;
+  }
+
+  .portfolio-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-card,
+  .portfolio-item {
+    padding: 1.25rem;
+  }
+
+  /* Optimize form for mobile */
+  .contact-form input,
+  .contact-form textarea {
+    border-width: 1px;
+    padding: 0.625rem 0.75rem;
+    font-size: 1rem;
+  }
+
+  /* Reduce hero height on mobile */
+  .hero {
+    min-height: 70vh;
+  }
+
+  /* Optimize header spacing on mobile */
+  .header-wrapper {
+    padding: 0.5rem 0;
+    gap: 0.25rem;
   }
 }
 
@@ -1589,6 +1638,46 @@ footer {
   
   .testimonial-card span {
     font-size: 0.65rem;
+  }
+
+  /* Extra optimizations for screens < 480px */
+  .hero {
+    min-height: 60vh;
+  }
+
+  .hero h1 {
+    font-size: 1.75rem;
+  }
+
+  .hero p {
+    font-size: 0.9rem;
+  }
+
+  .services-grid,
+  .portfolio-grid {
+    gap: 0.75rem;
+  }
+
+  .service-card,
+  .portfolio-item {
+    padding: 1rem;
+  }
+
+  .service-card h3,
+  .portfolio-item h3 {
+    font-size: 1rem;
+  }
+
+  .contact-form input,
+  .contact-form textarea {
+    padding: 0.5rem 0.625rem;
+    font-size: 16px;
+  }
+
+  .market-growth h2,
+  .portfolio h2,
+  .services h2 {
+    font-size: 1.75rem;
   }
 }
 
