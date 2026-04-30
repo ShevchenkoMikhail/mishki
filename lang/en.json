@@ -1,1 +1,107 @@
-{}
+{
+  "nav": {
+    "services": "Services",
+    "portfolio": "Portfolio",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Creating intelligent solutions for your business",
+    "subtitle": "We help automate processes and implement AI technologies for growth and efficiency.",
+    "cta_button": "Discuss the project"
+  },
+  "services": {
+    "title": "Our Expertise",
+    "card1": {
+      "title": "AI/ML Solutions",
+      "desc": "We develop and train models for data analysis, forecasting, and decision-making."
+    },
+    "card2": {
+      "title": "Integrations",
+      "desc": "Seamless integration of AI systems with your existing infrastructure."
+    },
+    "card3": {
+      "title": "Automations",
+      "desc": "Intelligent automation of business processes to increase efficiency."
+    },
+    "card4": {
+      "title": "Data Analysis",
+      "desc": "Deep analysis of your data to extract valuable insights."
+    },
+    "card5": {
+      "title": "Consulting",
+      "desc": "Expert consulting on AI strategy and implementation."
+    },
+    "card6": {
+      "title": "Custom Development",
+      "desc": "Tailored AI solutions designed specifically for your business needs."
+    },
+    "card7": {
+      "title": "Support & Maintenance",
+      "desc": "Ongoing support and optimization of your AI systems."
+    },
+    "card8": {
+      "title": "Training",
+      "desc": "Training your team to effectively use AI technologies."
+    }
+  },
+  "market": {
+    "title": "The AI market won't wait",
+    "stat1": {
+      "number": "+70%",
+      "desc": "average annual growth of investments in AI startups in Europe."
+    },
+    "stat2": {
+      "number": "+85%",
+      "desc": "of companies plan to implement AI in the next 2 years."
+    },
+    "stat3": {
+      "number": "$500B",
+      "desc": "projected AI market size by 2027."
+    }
+  },
+  "portfolio": {
+    "title": "Implemented Projects",
+    "case1": {
+      "title": "Predictive Analytics Platform for FinTech",
+      "desc": "AI-powered platform for financial forecasting and risk assessment."
+    },
+    "case2": {
+      "title": "Intelligent Automation System",
+      "desc": "Custom automation solution for enterprise workflow optimization."
+    },
+    "case3": {
+      "title": "AI-Powered Customer Analytics",
+      "desc": "Machine learning system for customer behavior analysis and insights."
+    }
+  },
+  "about": {
+    "title": "More than just code",
+    "text": "MishKi Agency is a team of strategists, developers, and enthusiasts dedicated to transforming your business with cutting-edge AI and automation technologies. We combine deep technical expertise with a results-driven approach.",
+    "stat1": "1000+ solved projects",
+    "stat2": "100+ happy clients",
+    "stat3": "10+ experts in the team"
+  },
+  "testimonials": {
+    "title": "What Our Clients Say"
+  },
+  "form": {
+    "title": "Ready to start?",
+    "subtitle": "Leave your contact details, and we will get in touch within 24 hours to discuss your project in detail.",
+    "name_placeholder": "Your Name",
+    "email_placeholder": "Email",
+    "message_placeholder": "Tell us about your task",
+    "consent": "I agree to the processing of personal data",
+    "submit_button": "Send Request",
+    "success_message": "Thank you! We received your request. Our team will contact you soon.",
+    "error_message": "An error occurred. Please try again later."
+  },
+  "footer": {
+    "copyright": "MishKi Agency. All rights reserved.",
+    "contacts_title": "Contacts",
+    "email": "info@mishki.agency",
+    "social": "Follow us on social media",
+    "nav_title": "Navigation",
+    "privacy": "Privacy Policy"
+  }
+}
