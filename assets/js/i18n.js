@@ -63,10 +63,18 @@ const i18n = (() => {
     if (langBtn) {
       langBtn.textContent = currentLang.toUpperCase();
       langBtn.setAttribute('data-lang', currentLang);
-      langBtn.addEventListener('click', () => {
+
+      const toggleLanguage = () => {
         const newLang = currentLang === 'ru' ? 'en' : 'ru';
         setLanguage(newLang);
-      });
+      };
+
+      // Support both click and touch events for better mobile compatibility
+      langBtn.addEventListener('click', toggleLanguage);
+      langBtn.addEventListener('touchstart', (e) => {
+        e.preventDefault();
+        toggleLanguage();
+      }, { passive: false });
     }
   };
 
